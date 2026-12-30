@@ -1,7 +1,7 @@
 {
   "id": "AS45-E039A2A81E9F54E9A743",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Координатор старта проектных работ",
   "agent": "avto-project-kickoff-coordinator",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "d657e08ba72b36532a6cd873f5eddb5e109c58e68c837917cd33e2f7c2310fc8"
+  "licensee": "public",
+  "terms_sha256": "c5da5aa814a88ba4d0bfc42001c9ff597ba5fcb3e9c8c8d9d0b5e1240842c4d1",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
